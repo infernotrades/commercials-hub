@@ -1,0 +1,42 @@
+# Approved Commercials Hub
+
+- **Always-On Screening Hub (Global CDN, Installable Phone/Desktop App):** **https://infernotrades.github.io/commercials-hub/**
+- **Live JSON Catalog:** https://infernotrades.github.io/commercials-hub/catalog.json
+- **Last Updated:** `2026-12-27T18:48:00-08:00`
+
+---
+
+## ★ 60 fps Cinema-Smooth Approved (3)
+
+### Highly Nailed Commercial — `v03_00` (60 FPS APPROVED · LATEST)
+- **Scores:** Vertical 9.89/10 · Wide 9.88/10 (2.95/3.00 Motion Fluidity, 1.50/1.50 DEMO Honesty, 1.50/1.50 Audio, 0 Blocker / 0 Major)
+- **Specs:** 20.000s · 60.000 fps CFR (1,200 frames) · 4 continuous sub-pixel scrolls w/ 180° shutter blur · 6/6 disjoint push-slides · -14.0 LUFS-I · -2.3 dBTP
+- **Notes:** 60 fps luxury editorial cut: Lookbook & Level 333 cherry/tortoiseshell macro storefront continuity, physical 40-frame Gel-X FitPlate accordion, persistent dark-velvet DEMO badge across all 555 booking frames, live synthetic character typing, 19-frame 60 fps spinner, 100%-solid off-stage handset sweep, centered End Card with unclipped radial glow and 102 stationary hold frames.
+- **Watch Section:** https://infernotrades.github.io/commercials-hub/#highly-nailed-v03_00
+- **Vertical MP4 (1080×1920 @ 60 fps):** https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4
+- **Wide MP4 (1920×1080 @ 60 fps):** https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4
+- **0.5× Slow-Mo (Vertical):** https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_vertical_transitions_slowmo.mp4
+- **0.5× Slow-Mo (Wide):** https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_wide_transitions_slowmo.mp4
+- **SHA-256:** Vertical `2d34c106aa94fb0bfd0bf8cfe5f260460cf1d9ce62628bc1845b58b6faedf357` · Wide `e48ef8833014e90aed586c3dbf0031bfdfd2d43eb005b31d1ba06b7436350692`
+
+### Call Daniel Commercial — `v02_02` (60 FPS APPROVED · LATEST)
+- **Scores:** Vertical 9.83/10 · Wide 9.80/10 (2.95/3.00 Motion Fluidity, 0 Blocker / 0 Major + symmetric centered End Card & unclipped logo halo)
+- **Specs:** 20.000s · 60.000 fps CFR (1,200 frames) · 65%–87% directional shutter blur · 0 flipbook jumps · -14.0 LUFS-I · -2.3 dBTP
+- **Notes:** 60 fps cinema-smooth cut: continuous floating-point full-page scrolling beneath locked sticky chrome, live character-by-character synthetic DEMO typing with active caret, 60 fps rotating spinner, disjoint clipped push-slides, 100%-solid off-stage handset sweep, centered Vertical End Card (150px symmetric margins), and unclipped radial logo glow.
+- **Watch Section:** https://infernotrades.github.io/commercials-hub/#call-daniel-v02_02
+- **Vertical MP4 (1080×1920 @ 60 fps):** https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_vertical.mp4
+- **Wide MP4 (1920×1080 @ 60 fps):** https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_wide.mp4
+- **0.5× Slow-Mo (Vertical):** https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_vertical_transitions_slowmo.mp4
+- **0.5× Slow-Mo (Wide):** https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_wide_transitions_slowmo.mp4
+- **SHA-256:** Vertical `79dba3fc7292b7fefe543fa86919c5864bf5d97c9736fa08334d57800e1acdae` · Wide `122681856692a34d17b216549767079f00243f778cf31b5433e2c59366a71c0c`
+
+### Packout Commercial — `v10_00` (60 FPS APPROVED · LATEST)
+- **Scores:** Vertical 9.82/10 · Wide 9.75/10 (2.95/3.00 Vertical & 2.94/3.00 Wide Motion Fluidity, 0 Blocker / 0 Major)
+- **Specs:** 20.000s · 60.000 fps CFR (1,200 frames) · 50f continuous Review PDF scroll w/ 180° shutter blur · 7/7 disjoint push-slides · -14.0 LUFS-I · -2.7 dBTP
+- **Notes:** 60 fps cinema-smooth cut: BOX DT1 Red pot restoration continuity from offline capture -> sync queue -> review PDF, 7-step live character typing with pulsing caret, 60 fps rotating sync/export spinners, 7/7 strictly disjoint clipped push-slides beneath locked sticky chrome, 100%-solid off-stage handset sweep, symmetric centered End Card with unclipped radial glow and 103 stationary hold frames.
+- **Watch Section:** https://infernotrades.github.io/commercials-hub/#packout-v10_00
+- **Vertical MP4 (1080×1920 @ 60 fps):** https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_vertical.mp4
+- **Wide MP4 (1920×1080 @ 60 fps):** https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_wide.mp4
+- **0.5× Slow-Mo (Vertical):** https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4
+- **0.5× Slow-Mo (Wide):** https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4
+- **SHA-256:** Vertical `85319d3b3edcdaea6b1713960fb739a077a2ca8a23fd455c0346b18bdfb129a4` · Wide `8c2b2ac51247d016cec1d9ac3c80b556d85f19c0072062db5f802d69d0fb31d8`
