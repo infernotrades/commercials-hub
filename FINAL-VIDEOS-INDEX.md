@@ -4,7 +4,17 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-29T00:36:00-08:00
+Updated 2026-12-29T01:06:00-08:00
+
+## [The CT Trail](https://infernotrades.github.io/commercials-hub/#the-ct-trail-v01_01) (v01_01)
+
+- Scores: Vertical 9.54/10 · Wide 9.50/10 (9.70 Audio/Sync, 9.60 Motion & Vertical Creative, 0 Blocker / 0 Major)
+- Specs: 21.000s · 60.000 fps CFR (1,260 frames) · HyperFrames + GSAP 60fps Spaghetti-Western × synthwave trailer · -13.9 LUFS-I · -3.8 dBTP
+- Notes: Full-bleed 60 fps browser survival-game trailer: pixel covered wagon cold open ('ONE BAG. FOUR DEGENS. SURVIVE THE CT TRAIL.'), staggered 'PICK YOUR CREW.' portrait cards (Ansem, Bangerz, Cobie, Orangie), 'BRIDGE EXPLOIT RIVER' choice with live resource meters and 'DANGEROUS BORDER' stamp, rug-pull candlestick cascade, 'LIQUIDATED.' vs 'VALHALLA OR BUST.' climax, and WCAG-AAA Valhalla 8-trader End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/the-ct-trail/v01_01/the-ct-trail_v01_01_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/the-ct-trail/v01_01/the-ct-trail_v01_01_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/the-ct-trail-v01_01-vertical.jpg)
+  - SHA-256: `47663e0844d9d5419556f880f6748c05fc1c9d8d78c6686710a47119f050678b`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/the-ct-trail/v01_01/the-ct-trail_v01_01_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/the-ct-trail/v01_01/the-ct-trail_v01_01_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/the-ct-trail-v01_01-wide.jpg)
+  - SHA-256: `65328c0d237ca6986bf5b511528b015cc14d9da04221cb0265eb88b4d0ba1f07`
 
 ## [Christmas Game Night](https://infernotrades.github.io/commercials-hub/#family-game-v01_01) (v01_01)
 

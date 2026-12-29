@@ -3,8 +3,46 @@
   "subtitle": "Always-on 60 fps full-bleed cinema commercials & game trailers. Native 60.000 fps CFR, 3-act original audio mastered to -14.0 LUFS-I, and verified by an independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
-  "updatedAt": "2026-12-29T00:36:00-08:00",
+  "updatedAt": "2026-12-29T01:06:00-08:00",
   "items": [
+    {
+      "id": "the-ct-trail-v01_01",
+      "shortLabel": "The CT Trail v01_01",
+      "displayTitle": "The CT Trail",
+      "durationSeconds": 21,
+      "title": "The CT Trail Commercial",
+      "version": "v01_01",
+      "badge": "HYPERFRAMES 60 FPS · APPROVED",
+      "scoresSummary": "Vertical 9.54/10 · Wide 9.50/10 (9.70 Audio/Sync, 9.60 Motion & Vertical Creative, 0 Blocker / 0 Major)",
+      "specs": "21.000s · 60.000 fps CFR (1,260 frames) · HyperFrames + GSAP 60fps Spaghetti-Western × synthwave trailer · -13.9 LUFS-I · -3.8 dBTP",
+      "notes": "Full-bleed 60 fps browser survival-game trailer: pixel covered wagon cold open ('ONE BAG. FOUR DEGENS. SURVIVE THE CT TRAIL.'), staggered 'PICK YOUR CREW.' portrait cards (Ansem, Bangerz, Cobie, Orangie), 'BRIDGE EXPLOIT RIVER' choice with live resource meters and 'DANGEROUS BORDER' stamp, rug-pull candlestick cascade, 'LIQUIDATED.' vs 'VALHALLA OR BUST.' climax, and WCAG-AAA Valhalla 8-trader End Card.",
+      "files": {
+        "vertical": {
+          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
+          "score": "9.54 / 10",
+          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
+          "path": "the-ct-trail/v01_01/the-ct-trail_v01_01_vertical.mp4",
+          "sha256": "47663e0844d9d5419556f880f6748c05fc1c9d8d78c6686710a47119f050678b",
+          "posterAt": 19
+        },
+        "wide": {
+          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
+          "score": "9.50 / 10",
+          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
+          "path": "the-ct-trail/v01_01/the-ct-trail_v01_01_wide.mp4",
+          "sha256": "65328c0d237ca6986bf5b511528b015cc14d9da04221cb0265eb88b4d0ba1f07",
+          "posterAt": 19
+        },
+        "slowmoVertical": {
+          "path": "the-ct-trail/v01_01/the-ct-trail_v01_01_vertical_transitions_slowmo.mp4",
+          "sha256": "62fc4078e36a36e20c90c0f316e80f10f525daad3b08ec0ebf30174ffc87255e"
+        },
+        "slowmoWide": {
+          "path": "the-ct-trail/v01_01/the-ct-trail_v01_01_wide_transitions_slowmo.mp4",
+          "sha256": "260b0f9338e7e18b37d5e881234ac4c107ff15581dc97aa5381e7e61293bd7e3"
+        }
+      }
+    },
     {
       "id": "family-game-v01_01",
       "shortLabel": "Christmas Game Night v01_01",
