@@ -4,7 +4,17 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-28T20:05:00-08:00
+Updated 2026-12-28T22:08:00-08:00
+
+## [Torta Pounder](https://infernotrades.github.io/commercials-hub/#torta-pounder-v02_01) (v02_01)
+
+- Scores: Wide 9.54/10 · Vertical 9.48/10 (9.80 Audio/Sync, 9.60–9.65 Motion Fluidity, 0 Blocker / 0 Major)
+- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · full-bleed 3-act comic trailer w/ 0.35x cup-occluded slow-mo · -14.01 LUFS-I · -2.75 dBTP
+- Notes: Full-bleed 60 fps dive-bar game trailer: Ricky's cold open ('TONY PROMISED / ONE DRINK.') with digital-silence drop into 'YEAH, RIGHT.', diagonal 3-panel crew reveal, native 2-row Vertical & Wide comic splits, live 2v2 Beer Pong with 0.35x slow-mo front-lip cup occlusion & splash burst, playable Rizz Empire LV 1 -> LV 2 surge, 7-cut Wall of Shame montage, and neon End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v02_01-vertical.jpg)
+  - SHA-256: `d8fd8da5ab2b753e77274b89ce206eaaca55ef107df5f032df4e8fac0cb695dd`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v02_01-wide.jpg)
+  - SHA-256: `abbdc7a5109a294cbaca052ac462c7ec656ed33ed5eac57039d51004d4da8ac4`
 
 ## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v01_00) (v01_00)
 
@@ -15,16 +25,6 @@ Updated 2026-12-28T20:05:00-08:00
   - SHA-256: `b8d281f4ffcc65de04caf1f1e34f819292e00ac4d261da4626e9273dc18469d7`
 - [wide MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v01_00-wide.jpg)
   - SHA-256: `9173974ab749eeab08526afd7b969018aecbcea636dc8622d03d7b3a4806dfff`
-
-## [Torta Pounder](https://infernotrades.github.io/commercials-hub/#torta-pounder-v01_00) (v01_00)
-
-- Scores: Wide 9.78/10 · Vertical 9.69/10 (2.96/3.00 Wide & 2.95/3.00 Vertical Motion Fluidity, 0 Blocker / 0 Major)
-- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 7 disjoint clipped push-slides w/ 180° shutter blur · continuous Wall of Shame scroll · -13.9 LUFS-I · -2.9 dBTP
-- Notes: 60 fps dive-bar comedy cut: Ricky's on a Thursday title hub, The Boys squad commands and group chat, Yesi choice, live 2v2 Beer Pong parabolic throw and SPLASH cup score update, landscape-to-portrait Rizz Empire one-thumb arcade burst, continuous sub-pixel Wall of Shame 31 Endings scroll, 100%-opaque off-stage exit, and centered End Card.
-- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v01_00-vertical.jpg)
-  - SHA-256: `ec1515d9a2970f846f79642cf67ad9362cb442fb968f3ee7ec146ae1e4c514fc`
-- [wide MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v01_00-wide.jpg)
-  - SHA-256: `3236e662d111bed5d16d9e1aacd939e3a271daa6e44555a18d0fda1e1691fa32`
 
 ## [Packout](https://infernotrades.github.io/commercials-hub/#packout-v10_00) (v10_00)
 

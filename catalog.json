@@ -1,10 +1,48 @@
 {
   "title": "Screening Room",
-  "subtitle": "Always-on 60 fps Cinema-Smooth commercial screening library. Every spot is rendered at native 60.000 fps CFR with continuous sub-pixel scrolling, 180° shutter blur, disjoint push-slides, -14.0 LUFS-I mastered audio, and passes an Independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
+  "subtitle": "Always-on 60 fps full-bleed cinema commercials & game trailers. Native 60.000 fps CFR, 3-act original audio mastered to -14.0 LUFS-I, and verified by an independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
-  "updatedAt": "2026-12-28T20:05:00-08:00",
+  "updatedAt": "2026-12-28T22:08:00-08:00",
   "items": [
+    {
+      "id": "torta-pounder-v02_01",
+      "shortLabel": "Torta Pounder v02_01",
+      "displayTitle": "Torta Pounder",
+      "durationSeconds": 20,
+      "title": "Torta Pounder Commercial",
+      "version": "v02_01",
+      "badge": "FULL-BLEED CINEMA · APPROVED",
+      "scoresSummary": "Wide 9.54/10 · Vertical 9.48/10 (9.80 Audio/Sync, 9.60–9.65 Motion Fluidity, 0 Blocker / 0 Major)",
+      "specs": "20.000s · 60.000 fps CFR (1,200 frames) · full-bleed 3-act comic trailer w/ 0.35x cup-occluded slow-mo · -14.01 LUFS-I · -2.75 dBTP",
+      "notes": "Full-bleed 60 fps dive-bar game trailer: Ricky's cold open ('TONY PROMISED / ONE DRINK.') with digital-silence drop into 'YEAH, RIGHT.', diagonal 3-panel crew reveal, native 2-row Vertical & Wide comic splits, live 2v2 Beer Pong with 0.35x slow-mo front-lip cup occlusion & splash burst, playable Rizz Empire LV 1 -> LV 2 surge, 7-cut Wall of Shame montage, and neon End Card.",
+      "files": {
+        "vertical": {
+          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
+          "score": "9.48 / 10",
+          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
+          "path": "torta-pounder/v02_01/torta-pounder_v02_01_vertical.mp4",
+          "sha256": "d8fd8da5ab2b753e77274b89ce206eaaca55ef107df5f032df4e8fac0cb695dd",
+          "posterAt": 19
+        },
+        "wide": {
+          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
+          "score": "9.54 / 10",
+          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
+          "path": "torta-pounder/v02_01/torta-pounder_v02_01_wide.mp4",
+          "sha256": "abbdc7a5109a294cbaca052ac462c7ec656ed33ed5eac57039d51004d4da8ac4",
+          "posterAt": 19
+        },
+        "slowmoVertical": {
+          "path": "torta-pounder/v02_01/torta-pounder_v02_01_vertical_transitions_slowmo.mp4",
+          "sha256": "4413b1d9da52a752d8efa522b875d2d42d2e273662442f59ee0446d3a20ad4c1"
+        },
+        "slowmoWide": {
+          "path": "torta-pounder/v02_01/torta-pounder_v02_01_wide_transitions_slowmo.mp4",
+          "sha256": "a1c93c5c50296287c07129c66958943304d3f2af80f3b22b1e34f1d5bf8801fb"
+        }
+      }
+    },
     {
       "id": "exit-liquidity-v01_00",
       "shortLabel": "Exit Liquidity v01_00",
@@ -40,44 +78,6 @@
         "slowmoWide": {
           "path": "exit-liquidity/v01_00/exit-liquidity_v01_00_wide_transitions_slowmo.mp4",
           "sha256": "a2ccd79a608cb062306ee6e24cb7d7be50cd58c8a313b9c8fb8be57d82390028"
-        }
-      }
-    },
-    {
-      "id": "torta-pounder-v01_00",
-      "shortLabel": "Torta Pounder v01_00",
-      "displayTitle": "Torta Pounder",
-      "durationSeconds": 20,
-      "title": "Torta Pounder Commercial",
-      "version": "v01_00",
-      "badge": "60 FPS APPROVED · LATEST",
-      "scoresSummary": "Wide 9.78/10 · Vertical 9.69/10 (2.96/3.00 Wide & 2.95/3.00 Vertical Motion Fluidity, 0 Blocker / 0 Major)",
-      "specs": "20.000s · 60.000 fps CFR (1,200 frames) · 7 disjoint clipped push-slides w/ 180° shutter blur · continuous Wall of Shame scroll · -13.9 LUFS-I · -2.9 dBTP",
-      "notes": "60 fps dive-bar comedy cut: Ricky's on a Thursday title hub, The Boys squad commands and group chat, Yesi choice, live 2v2 Beer Pong parabolic throw and SPLASH cup score update, landscape-to-portrait Rizz Empire one-thumb arcade burst, continuous sub-pixel Wall of Shame 31 Endings scroll, 100%-opaque off-stage exit, and centered End Card.",
-      "files": {
-        "vertical": {
-          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
-          "score": "9.69 / 10",
-          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
-          "path": "torta-pounder/v01_00/torta-pounder_v01_00_vertical.mp4",
-          "sha256": "ec1515d9a2970f846f79642cf67ad9362cb442fb968f3ee7ec146ae1e4c514fc",
-          "posterAt": 19
-        },
-        "wide": {
-          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
-          "score": "9.78 / 10",
-          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
-          "path": "torta-pounder/v01_00/torta-pounder_v01_00_wide.mp4",
-          "sha256": "3236e662d111bed5d16d9e1aacd939e3a271daa6e44555a18d0fda1e1691fa32",
-          "posterAt": 1
-        },
-        "slowmoVertical": {
-          "path": "torta-pounder/v01_00/torta-pounder_v01_00_vertical_transitions_slowmo.mp4",
-          "sha256": "82b66c49d5c810f51069019781cba0765d96eac9d80d5760257c3dea50c957dc"
-        },
-        "slowmoWide": {
-          "path": "torta-pounder/v01_00/torta-pounder_v01_00_wide_transitions_slowmo.mp4",
-          "sha256": "defca63e7db79b889706396b8e8e546360b25829eaf198b08aee954ed04c58d8"
         }
       }
     },
