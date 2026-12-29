@@ -4,7 +4,17 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-28T22:08:00-08:00
+Updated 2026-12-28T23:12:00-08:00
+
+## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v02_02) (v02_02)
+
+- Scores: Vertical 9.55/10 · Wide 9.54/10 (9.70 Audio/SFX, 9.60 Creative & Pacing, 0 Blocker / 0 Major)
+- Specs: 22.000s · 60.000 fps CFR (1,320 frames) · full-bleed synthwave arcade trailer w/ 0.35x slow-mo dodge · -14.00 LUFS-I · -2.12 dBTP
+- Notes: Full-bleed 60 fps CT supercar getaway trailer: '$1,000 BAG.' & '3 LANES.' cold open with digital-silence laser-eye freeze into 'GET RICH. GET OUT. OR GET REKT.', 3-panel '10 DRIVERS.' comic cuts, native 16:9 & 9:16 live gameplay capture, 'EXIT PASSED · MULTIPLIER UP' (2x), 0.35x slow-mo Red District sell-wall drift with low-pass audio sweep, 'CRASH OUT / CASH OUT' split climax, café & Repo Depot smash-cuts, and pixel wordmark End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v02_02-vertical.jpg)
+  - SHA-256: `23d6714dc80f7ee424ec99b0e31f8f7a0d7c57e12ac918e3acf8590ee1b40d9a`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v02_02-wide.jpg)
+  - SHA-256: `7d1d9fbee51cb80c93ff3e9b1ab01ccf5aac61d6b29751e09636b0680159950e`
 
 ## [Torta Pounder](https://infernotrades.github.io/commercials-hub/#torta-pounder-v02_01) (v02_01)
 
@@ -15,16 +25,6 @@ Updated 2026-12-28T22:08:00-08:00
   - SHA-256: `d8fd8da5ab2b753e77274b89ce206eaaca55ef107df5f032df4e8fac0cb695dd`
 - [wide MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v02_01-wide.jpg)
   - SHA-256: `abbdc7a5109a294cbaca052ac462c7ec656ed33ed5eac57039d51004d4da8ac4`
-
-## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v01_00) (v01_00)
-
-- Scores: Vertical 9.83/10 · Wide 9.78/10 (2.97/3.00 Motion Fluidity in both formats, 0 Blocker / 0 Major)
-- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 5 disjoint clipped push-slides w/ 180° shutter blur · 0 frozen gameplay frames · -13.9 LUFS-I · -2.3 dBTP
-- Notes: 60 fps retro-arcade hype cut: Unipcs driver select, BUY THE PUMP and SELL THE DUMP lane switches, CONVICTION double-gain 4x HOT streak, whale barrier slalom, BANK $4,975 exit ramp, 100%-opaque off-stage handset sweep, and centered neon End Card.
-- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v01_00-vertical.jpg)
-  - SHA-256: `b8d281f4ffcc65de04caf1f1e34f819292e00ac4d261da4626e9273dc18469d7`
-- [wide MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v01_00-wide.jpg)
-  - SHA-256: `9173974ab749eeab08526afd7b969018aecbcea636dc8622d03d7b3a4806dfff`
 
 ## [Packout](https://infernotrades.github.io/commercials-hub/#packout-v10_00) (v10_00)
 
