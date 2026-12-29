@@ -3,7 +3,7 @@
   "subtitle": "Always-on 60 fps Cinema-Smooth commercial screening library. Every spot is rendered at native 60.000 fps CFR with continuous sub-pixel scrolling, 180° shutter blur, disjoint push-slides, -14.0 LUFS-I mastered audio, and passes an Independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
-  "updatedAt": "2026-12-28T19:33:00-08:00",
+  "updatedAt": "2026-12-28T20:05:00-08:00",
   "items": [
     {
       "id": "exit-liquidity-v01_00",
@@ -80,82 +80,6 @@
           "sha256": "defca63e7db79b889706396b8e8e546360b25829eaf198b08aee954ed04c58d8"
         }
       }
-    },
-    {
-      "id": "highly-nailed-v03_00",
-      "shortLabel": "Highly Nailed v03_00",
-      "title": "Highly Nailed Commercial",
-      "version": "v03_00",
-      "badge": "60 FPS APPROVED · LATEST",
-      "scoresSummary": "Vertical 9.89/10 · Wide 9.88/10 (2.95/3.00 Motion Fluidity, 1.50/1.50 DEMO Honesty, 1.50/1.50 Audio, 0 Blocker / 0 Major)",
-      "specs": "20.000s · 60.000 fps CFR (1,200 frames) · 4 continuous sub-pixel scrolls w/ 180° shutter blur · 6/6 disjoint push-slides · -14.0 LUFS-I · -2.3 dBTP",
-      "notes": "60 fps luxury editorial cut: Lookbook & Level 333 cherry/tortoiseshell macro storefront continuity, physical 40-frame Gel-X FitPlate accordion, persistent dark-velvet DEMO badge across all 555 booking frames, live synthetic character typing, 19-frame 60 fps spinner, 100%-solid off-stage handset sweep, centered End Card with unclipped radial glow and 102 stationary hold frames.",
-      "files": {
-        "vertical": {
-          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
-          "score": "9.89 / 10",
-          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
-          "path": "highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4",
-          "sha256": "2d34c106aa94fb0bfd0bf8cfe5f260460cf1d9ce62628bc1845b58b6faedf357",
-          "posterAt": 19
-        },
-        "wide": {
-          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
-          "score": "9.88 / 10",
-          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
-          "path": "highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4",
-          "sha256": "e48ef8833014e90aed586c3dbf0031bfdfd2d43eb005b31d1ba06b7436350692",
-          "posterAt": 2
-        },
-        "slowmoVertical": {
-          "path": "highly-nailed/v03_00/highly-nailed_v03_00_vertical_transitions_slowmo.mp4",
-          "sha256": "28e7fbe32f8f0bd4ea3402b7d3be1d8163f2d6e845fc879431cdbaf531c7142b"
-        },
-        "slowmoWide": {
-          "path": "highly-nailed/v03_00/highly-nailed_v03_00_wide_transitions_slowmo.mp4",
-          "sha256": "09ac62cdeffe24849a554d8e77cfced1dd7bceb6e039c134844fcc365aedcfb7"
-        }
-      },
-      "displayTitle": "Highly Nailed",
-      "durationSeconds": 20
-    },
-    {
-      "id": "call-daniel-v02_02",
-      "shortLabel": "Call Daniel v02_02",
-      "title": "Call Daniel Commercial",
-      "version": "v02_02",
-      "badge": "60 FPS APPROVED · LATEST",
-      "scoresSummary": "Vertical 9.83/10 · Wide 9.80/10 (2.95/3.00 Motion Fluidity, 0 Blocker / 0 Major + symmetric centered End Card & unclipped logo halo)",
-      "specs": "20.000s · 60.000 fps CFR (1,200 frames) · 65%–87% directional shutter blur · 0 flipbook jumps · -14.0 LUFS-I · -2.3 dBTP",
-      "notes": "60 fps cinema-smooth cut: continuous floating-point full-page scrolling beneath locked sticky chrome, live character-by-character synthetic DEMO typing with active caret, 60 fps rotating spinner, disjoint clipped push-slides, 100%-solid off-stage handset sweep, centered Vertical End Card (150px symmetric margins), and unclipped radial logo glow.",
-      "files": {
-        "vertical": {
-          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
-          "score": "9.83 / 10",
-          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
-          "path": "call-daniel/v02_02/call-daniel_v02_02_vertical.mp4",
-          "sha256": "79dba3fc7292b7fefe543fa86919c5864bf5d97c9736fa08334d57800e1acdae",
-          "posterAt": 19
-        },
-        "wide": {
-          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
-          "score": "9.80 / 10",
-          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
-          "path": "call-daniel/v02_02/call-daniel_v02_02_wide.mp4",
-          "sha256": "122681856692a34d17b216549767079f00243f778cf31b5433e2c59366a71c0c",
-          "posterAt": 2
-        },
-        "slowmoVertical": {
-          "path": "call-daniel/v02_02/call-daniel_v02_02_vertical_transitions_slowmo.mp4",
-          "sha256": "72b6e1b7914b69176f26b4112467d789485097133a8890a1fe7ab6498edc6151"
-        },
-        "slowmoWide": {
-          "path": "call-daniel/v02_02/call-daniel_v02_02_wide_transitions_slowmo.mp4",
-          "sha256": "bd47f0ed7ce6391901f2222c2fddb5b1488c38b2645eecbceb17ff7bd05fbdfd"
-        }
-      },
-      "displayTitle": "Call Daniel",
-      "durationSeconds": 20
     },
     {
       "id": "packout-v10_00",

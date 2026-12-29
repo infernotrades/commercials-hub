@@ -4,7 +4,7 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-28T19:33:00-08:00
+Updated 2026-12-28T20:05:00-08:00
 
 ## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v01_00) (v01_00)
 
@@ -25,26 +25,6 @@ Updated 2026-12-28T19:33:00-08:00
   - SHA-256: `ec1515d9a2970f846f79642cf67ad9362cb442fb968f3ee7ec146ae1e4c514fc`
 - [wide MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v01_00-wide.jpg)
   - SHA-256: `3236e662d111bed5d16d9e1aacd939e3a271daa6e44555a18d0fda1e1691fa32`
-
-## [Highly Nailed](https://infernotrades.github.io/commercials-hub/#highly-nailed-v03_00) (v03_00)
-
-- Scores: Vertical 9.89/10 · Wide 9.88/10 (2.95/3.00 Motion Fluidity, 1.50/1.50 DEMO Honesty, 1.50/1.50 Audio, 0 Blocker / 0 Major)
-- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 4 continuous sub-pixel scrolls w/ 180° shutter blur · 6/6 disjoint push-slides · -14.0 LUFS-I · -2.3 dBTP
-- Notes: 60 fps luxury editorial cut: Lookbook & Level 333 cherry/tortoiseshell macro storefront continuity, physical 40-frame Gel-X FitPlate accordion, persistent dark-velvet DEMO badge across all 555 booking frames, live synthetic character typing, 19-frame 60 fps spinner, 100%-solid off-stage handset sweep, centered End Card with unclipped radial glow and 102 stationary hold frames.
-- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/highly-nailed-v03_00-vertical.jpg)
-  - SHA-256: `2d34c106aa94fb0bfd0bf8cfe5f260460cf1d9ce62628bc1845b58b6faedf357`
-- [wide MP4](https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/highly-nailed/v03_00/highly-nailed_v03_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/highly-nailed-v03_00-wide.jpg)
-  - SHA-256: `e48ef8833014e90aed586c3dbf0031bfdfd2d43eb005b31d1ba06b7436350692`
-
-## [Call Daniel](https://infernotrades.github.io/commercials-hub/#call-daniel-v02_02) (v02_02)
-
-- Scores: Vertical 9.83/10 · Wide 9.80/10 (2.95/3.00 Motion Fluidity, 0 Blocker / 0 Major + symmetric centered End Card & unclipped logo halo)
-- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 65%–87% directional shutter blur · 0 flipbook jumps · -14.0 LUFS-I · -2.3 dBTP
-- Notes: 60 fps cinema-smooth cut: continuous floating-point full-page scrolling beneath locked sticky chrome, live character-by-character synthetic DEMO typing with active caret, 60 fps rotating spinner, disjoint clipped push-slides, 100%-solid off-stage handset sweep, centered Vertical End Card (150px symmetric margins), and unclipped radial logo glow.
-- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/call-daniel-v02_02-vertical.jpg)
-  - SHA-256: `79dba3fc7292b7fefe543fa86919c5864bf5d97c9736fa08334d57800e1acdae`
-- [wide MP4](https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/call-daniel/v02_02/call-daniel_v02_02_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/call-daniel-v02_02-wide.jpg)
-  - SHA-256: `122681856692a34d17b216549767079f00243f778cf31b5433e2c59366a71c0c`
 
 ## [Packout](https://infernotrades.github.io/commercials-hub/#packout-v10_00) (v10_00)
 

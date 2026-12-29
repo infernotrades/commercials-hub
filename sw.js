@@ -1,4 +1,4 @@
-const cacheName = 'commercials-hub-49e22d6d3767';
+const cacheName = 'commercials-hub-7e1ed9e9a9f8';
 const assets = [
   "./",
   "manifest.webmanifest",
@@ -10,10 +10,6 @@ const assets = [
   "posters/exit-liquidity-v01_00-wide.jpg",
   "posters/torta-pounder-v01_00-vertical.jpg",
   "posters/torta-pounder-v01_00-wide.jpg",
-  "posters/highly-nailed-v03_00-vertical.jpg",
-  "posters/highly-nailed-v03_00-wide.jpg",
-  "posters/call-daniel-v02_02-vertical.jpg",
-  "posters/call-daniel-v02_02-wide.jpg",
   "posters/packout-v10_00-vertical.jpg",
   "posters/packout-v10_00-wide.jpg"
 ];
