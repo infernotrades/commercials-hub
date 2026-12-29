@@ -4,7 +4,17 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-27T18:48:00-08:00
+Updated 2026-12-28T19:29:00-08:00
+
+## [Torta Pounder](https://infernotrades.github.io/commercials-hub/#torta-pounder-v01_00) (v01_00)
+
+- Scores: Wide 9.78/10 · Vertical 9.69/10 (2.96/3.00 Wide & 2.95/3.00 Vertical Motion Fluidity, 0 Blocker / 0 Major)
+- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 7 disjoint clipped push-slides w/ 180° shutter blur · continuous Wall of Shame scroll · -13.9 LUFS-I · -2.9 dBTP
+- Notes: 60 fps dive-bar comedy cut: Ricky's on a Thursday title hub, The Boys squad commands and group chat, Yesi choice, live 2v2 Beer Pong parabolic throw and SPLASH cup score update, landscape-to-portrait Rizz Empire one-thumb arcade burst, continuous sub-pixel Wall of Shame 31 Endings scroll, 100%-opaque off-stage exit, and centered End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v01_00-vertical.jpg)
+  - SHA-256: `ec1515d9a2970f846f79642cf67ad9362cb442fb968f3ee7ec146ae1e4c514fc`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v01_00/torta-pounder_v01_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v01_00-wide.jpg)
+  - SHA-256: `3236e662d111bed5d16d9e1aacd939e3a271daa6e44555a18d0fda1e1691fa32`
 
 ## [Highly Nailed](https://infernotrades.github.io/commercials-hub/#highly-nailed-v03_00) (v03_00)
 

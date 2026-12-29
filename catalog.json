@@ -3,8 +3,46 @@
   "subtitle": "Always-on 60 fps Cinema-Smooth commercial screening library. Every spot is rendered at native 60.000 fps CFR with continuous sub-pixel scrolling, 180° shutter blur, disjoint push-slides, -14.0 LUFS-I mastered audio, and passes an Independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
-  "updatedAt": "2026-12-27T18:48:00-08:00",
+  "updatedAt": "2026-12-28T19:29:00-08:00",
   "items": [
+    {
+      "id": "torta-pounder-v01_00",
+      "shortLabel": "Torta Pounder v01_00",
+      "displayTitle": "Torta Pounder",
+      "durationSeconds": 20,
+      "title": "Torta Pounder Commercial",
+      "version": "v01_00",
+      "badge": "60 FPS APPROVED · LATEST",
+      "scoresSummary": "Wide 9.78/10 · Vertical 9.69/10 (2.96/3.00 Wide & 2.95/3.00 Vertical Motion Fluidity, 0 Blocker / 0 Major)",
+      "specs": "20.000s · 60.000 fps CFR (1,200 frames) · 7 disjoint clipped push-slides w/ 180° shutter blur · continuous Wall of Shame scroll · -13.9 LUFS-I · -2.9 dBTP",
+      "notes": "60 fps dive-bar comedy cut: Ricky's on a Thursday title hub, The Boys squad commands and group chat, Yesi choice, live 2v2 Beer Pong parabolic throw and SPLASH cup score update, landscape-to-portrait Rizz Empire one-thumb arcade burst, continuous sub-pixel Wall of Shame 31 Endings scroll, 100%-opaque off-stage exit, and centered End Card.",
+      "files": {
+        "vertical": {
+          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
+          "score": "9.69 / 10",
+          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
+          "path": "torta-pounder/v01_00/torta-pounder_v01_00_vertical.mp4",
+          "sha256": "ec1515d9a2970f846f79642cf67ad9362cb442fb968f3ee7ec146ae1e4c514fc",
+          "posterAt": 19
+        },
+        "wide": {
+          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
+          "score": "9.78 / 10",
+          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
+          "path": "torta-pounder/v01_00/torta-pounder_v01_00_wide.mp4",
+          "sha256": "3236e662d111bed5d16d9e1aacd939e3a271daa6e44555a18d0fda1e1691fa32",
+          "posterAt": 1
+        },
+        "slowmoVertical": {
+          "path": "torta-pounder/v01_00/torta-pounder_v01_00_vertical_transitions_slowmo.mp4",
+          "sha256": "82b66c49d5c810f51069019781cba0765d96eac9d80d5760257c3dea50c957dc"
+        },
+        "slowmoWide": {
+          "path": "torta-pounder/v01_00/torta-pounder_v01_00_wide_transitions_slowmo.mp4",
+          "sha256": "defca63e7db79b889706396b8e8e546360b25829eaf198b08aee954ed04c58d8"
+        }
+      }
+    },
     {
       "id": "highly-nailed-v03_00",
       "shortLabel": "Highly Nailed v03_00",

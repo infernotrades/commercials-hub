@@ -1,4 +1,4 @@
-const cacheName = 'commercials-hub-7e085060025e';
+const cacheName = 'commercials-hub-1319cbefe395';
 const assets = [
   "./",
   "manifest.webmanifest",
@@ -6,6 +6,8 @@ const assets = [
   "fonts/manrope-latin.woff2",
   "icons/icon-192.png",
   "icons/icon-512.png",
+  "posters/torta-pounder-v01_00-vertical.jpg",
+  "posters/torta-pounder-v01_00-wide.jpg",
   "posters/highly-nailed-v03_00-vertical.jpg",
   "posters/highly-nailed-v03_00-wide.jpg",
   "posters/call-daniel-v02_02-vertical.jpg",
