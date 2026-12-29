@@ -1,6 +1,29 @@
-self.addEventListener('install', () => {
-  self.skipWaiting();
+const cacheName = 'commercials-hub-7e085060025e';
+const assets = [
+  "./",
+  "manifest.webmanifest",
+  "fonts/bricolage-grotesque-latin.woff2",
+  "fonts/manrope-latin.woff2",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "posters/highly-nailed-v03_00-vertical.jpg",
+  "posters/highly-nailed-v03_00-wide.jpg",
+  "posters/call-daniel-v02_02-vertical.jpg",
+  "posters/call-daniel-v02_02-wide.jpg",
+  "posters/packout-v10_00-vertical.jpg",
+  "posters/packout-v10_00-wide.jpg"
+];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(assets)).then(() => self.skipWaiting()));
 });
-self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys
+    .filter(key => key.startsWith('commercials-hub-') && key !== cacheName)
+    .map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET' || request.destination === 'video' || request.headers.has('range')) return;
+  const key = request.mode === 'navigate' ? './' : request;
+  event.respondWith(fetch(request).catch(() => caches.match(key, { cacheName })));
 });

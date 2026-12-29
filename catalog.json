@@ -1,5 +1,5 @@
 {
-  "title": "Approved Commercials Hub",
+  "title": "Screening Room",
   "subtitle": "Always-on 60 fps Cinema-Smooth commercial screening library. Every spot is rendered at native 60.000 fps CFR with continuous sub-pixel scrolling, 180° shutter blur, disjoint push-slides, -14.0 LUFS-I mastered audio, and passes an Independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
@@ -20,14 +20,16 @@
           "score": "9.89 / 10",
           "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
           "path": "highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4",
-          "sha256": "2d34c106aa94fb0bfd0bf8cfe5f260460cf1d9ce62628bc1845b58b6faedf357"
+          "sha256": "2d34c106aa94fb0bfd0bf8cfe5f260460cf1d9ce62628bc1845b58b6faedf357",
+          "posterAt": 19
         },
         "wide": {
           "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
           "score": "9.88 / 10",
           "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
           "path": "highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4",
-          "sha256": "e48ef8833014e90aed586c3dbf0031bfdfd2d43eb005b31d1ba06b7436350692"
+          "sha256": "e48ef8833014e90aed586c3dbf0031bfdfd2d43eb005b31d1ba06b7436350692",
+          "posterAt": 2
         },
         "slowmoVertical": {
           "path": "highly-nailed/v03_00/highly-nailed_v03_00_vertical_transitions_slowmo.mp4",
@@ -37,7 +39,9 @@
           "path": "highly-nailed/v03_00/highly-nailed_v03_00_wide_transitions_slowmo.mp4",
           "sha256": "09ac62cdeffe24849a554d8e77cfced1dd7bceb6e039c134844fcc365aedcfb7"
         }
-      }
+      },
+      "displayTitle": "Highly Nailed",
+      "durationSeconds": 20
     },
     {
       "id": "call-daniel-v02_02",
@@ -54,14 +58,16 @@
           "score": "9.83 / 10",
           "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
           "path": "call-daniel/v02_02/call-daniel_v02_02_vertical.mp4",
-          "sha256": "79dba3fc7292b7fefe543fa86919c5864bf5d97c9736fa08334d57800e1acdae"
+          "sha256": "79dba3fc7292b7fefe543fa86919c5864bf5d97c9736fa08334d57800e1acdae",
+          "posterAt": 19
         },
         "wide": {
           "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
           "score": "9.80 / 10",
           "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
           "path": "call-daniel/v02_02/call-daniel_v02_02_wide.mp4",
-          "sha256": "122681856692a34d17b216549767079f00243f778cf31b5433e2c59366a71c0c"
+          "sha256": "122681856692a34d17b216549767079f00243f778cf31b5433e2c59366a71c0c",
+          "posterAt": 2
         },
         "slowmoVertical": {
           "path": "call-daniel/v02_02/call-daniel_v02_02_vertical_transitions_slowmo.mp4",
@@ -71,7 +77,9 @@
           "path": "call-daniel/v02_02/call-daniel_v02_02_wide_transitions_slowmo.mp4",
           "sha256": "bd47f0ed7ce6391901f2222c2fddb5b1488c38b2645eecbceb17ff7bd05fbdfd"
         }
-      }
+      },
+      "displayTitle": "Call Daniel",
+      "durationSeconds": 20
     },
     {
       "id": "packout-v10_00",
@@ -88,14 +96,16 @@
           "score": "9.82 / 10",
           "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
           "path": "packout/v10_00/packout_v10_00_vertical.mp4",
-          "sha256": "85319d3b3edcdaea6b1713960fb739a077a2ca8a23fd455c0346b18bdfb129a4"
+          "sha256": "85319d3b3edcdaea6b1713960fb739a077a2ca8a23fd455c0346b18bdfb129a4",
+          "posterAt": 19
         },
         "wide": {
           "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
           "score": "9.75 / 10",
           "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
           "path": "packout/v10_00/packout_v10_00_wide.mp4",
-          "sha256": "8c2b2ac51247d016cec1d9ac3c80b556d85f19c0072062db5f802d69d0fb31d8"
+          "sha256": "8c2b2ac51247d016cec1d9ac3c80b556d85f19c0072062db5f802d69d0fb31d8",
+          "posterAt": 2
         },
         "slowmoVertical": {
           "path": "packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4",
@@ -105,7 +115,9 @@
           "path": "packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4",
           "sha256": "694810f8b4009792a4cd57dcbb27f4919328e0c282ef611fb50f7eb409a13fab"
         }
-      }
+      },
+      "displayTitle": "Packout",
+      "durationSeconds": 20
     }
   ]
 }

@@ -1,14 +1,13 @@
 {
   "id": "/commercials-hub/",
-  "name": "Commercials Hub",
-  "short_name": "Commercials",
-  "description": "Always-on 60 fps Approved Commercials screening library",
+  "name": "Screening Room",
+  "short_name": "Screening Room",
   "start_url": "/commercials-hub/",
   "scope": "/commercials-hub/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0b0e14",
-  "theme_color": "#0b0e14",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
   "icons": [
     {
       "src": "/commercials-hub/icons/icon-192.png",

@@ -1,332 +1,473 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#0b0e14" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Commercials" />
-  <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
-  <title>Approved Commercials Hub</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Screening Room</title>
   <style>
-    :root {
-      --bg: #0b0e14;
-      --surface: #141923;
-      --surface-2: #1b2230;
-      --border: #273145;
-      --text: #f3f6fb;
-      --muted: #9aa6ba;
-      --ok-bg: rgba(34, 197, 94, 0.14);
-      --ok-bd: rgba(34, 197, 94, 0.42);
-      --ok-txt: #86efac;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: radial-gradient(circle at 20% 0%, #192234 0%, var(--bg) 52%);
-      color: var(--text);
-      line-height: 1.5;
-      padding: 24px 16px 64px;
-    }
-    main { max-width: 1160px; margin: 0 auto; }
-    header.hero {
-      display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: flex-end; gap: 16px;
-      padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 20px;
-    }
-    .badge {
-      display: inline-block; background: var(--ok-bg); color: var(--ok-txt);
-      border: 1px solid var(--ok-bd); border-radius: 999px;
-      padding: 4px 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
-    }
-    h1 { margin: 10px 0 6px; font-size: clamp(24px, 4vw, 34px); letter-spacing: -0.02em; }
-    p.sub { margin: 0; color: var(--muted); font-size: 14px; max-width: 74ch; }
-    .hero-actions, .actions, .proj-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-    a.btn, button.btn {
-      color: #f8fafc; text-decoration: none; background: var(--surface-2);
-      border: 1px solid var(--border); border-radius: 10px;
-      padding: 7px 13px; font-size: 13px; font-weight: 600; cursor: pointer;
-      font-family: inherit;
-    }
-    button.btn.primary {
-      background: var(--ok-bg); border-color: var(--ok-bd); color: var(--ok-txt);
-    }
-    button.btn.primary:hover { background: rgba(34, 197, 94, 0.24); border-color: rgba(74, 222, 128, 0.65); }
-    a.btn.subtle, button.btn.subtle { background: transparent; color: #cbd5e1; }
-    a.btn:hover, button.btn:hover { background: #263147; border-color: #3d4d6d; }
-    .install-tip {
-      margin: 0 0 18px; padding: 11px 14px; border-radius: 12px;
-      background: rgba(96, 165, 250, 0.10); border: 1px solid rgba(96, 165, 250, 0.34);
-      color: #dbeafe; font-size: 13px;
-    }
-    .toolbar {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      gap: 12px; margin-bottom: 22px;
-    }
-    nav.jump { display: flex; flex-wrap: wrap; gap: 8px; }
-    nav.jump a {
-      color: var(--ok-txt); text-decoration: none; background: var(--ok-bg);
-      border: 1px solid var(--ok-bd); border-radius: 999px;
-      padding: 6px 14px; font-size: 13px; font-weight: 600;
-    }
-    nav.jump a:hover { background: rgba(34, 197, 94, 0.24); }
-    section.project {
-      background: rgba(20, 25, 35, 0.74); border: 1px solid var(--ok-bd);
-      border-radius: 20px; padding: 20px; margin-bottom: 24px;
-      box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.18), 0 18px 42px rgba(0, 0, 0, 0.35);
-    }
-    .proj-head {
-      display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: center; gap: 10px; margin-bottom: 14px;
-    }
-    .proj-head h2 { margin: 0; font-size: 21px; }
-    .proj-meta { color: var(--muted); font-size: 13px; margin-top: 2px; }
-    .compare-note {
-      margin: 0 0 14px; padding: 10px 14px; border-radius: 12px; font-size: 13px;
-      background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34, 197, 94, 0.25); color: #dcfce7;
-    }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; align-items: start; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
-    .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; }
-    .card h3 { margin: 0; font-size: 16px; }
-    .score { color: var(--ok-txt); font-weight: 700; font-size: 14px; white-space: nowrap; }
-    video { width: 100%; border-radius: 10px; background: #000; display: block; }
-    video.vertical { max-height: 74vh; object-fit: contain; }
-    .meta {
-      margin-top: 10px; display: flex; justify-content: space-between;
-      align-items: center; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--muted);
-    }
-    .hidden { display: none !important; }
-    footer.foot {
-      margin-top: 28px; padding: 14px 18px; border-radius: 14px;
-      background: var(--surface); border: 1px dashed var(--border);
-      color: var(--muted); font-size: 13px;
-    }
-    footer.foot strong { color: var(--text); }
-  </style>
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fonts/bricolage-grotesque-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Manrope;
+  src: url("fonts/manrope-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --canvas: #0a0a0c;
+  --surface: #131317;
+  --ink: #f4f2ee;
+  --muted: #9b9a97;
+  --gold: #e5c285;
+  --hairline: 1px solid rgba(255,255,255,.08);
+  --display: "Bricolage Grotesque", sans-serif;
+  --body: .9375rem;
+  --small: .8125rem;
+  --edge: clamp(24px, 4vw, 64px);
+  --radius: 6px;
+  --motion: 180ms cubic-bezier(.22,1,.36,1);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  margin: auto;
+  max-width: 1680px;
+  padding: 0 var(--edge) 40px;
+  font: 600 var(--body)/1.5 Manrope, sans-serif;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+button, a, summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  transition: transform var(--motion), opacity var(--motion);
+  -webkit-tap-highlight-color: transparent;
+}
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+button:active, a:active, summary:active { transform: scale(.97); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+header {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  gap: 16px;
+  border-bottom: var(--hairline);
+  color: var(--muted);
+  font-size: var(--small);
+}
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-right: auto;
+  font: 700 var(--body)/1.1 var(--display);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.brand svg { color: var(--gold); width: 28px; height: 24px; }
+#install, .specs a { color: var(--gold); }
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(208px, 18vw, 288px);
+  gap: 32px;
+  margin-top: 32px;
+}
+section { container-type: inline-size; }
+.stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: min(56.25cqw, 72svh);
+  container-type: size;
+}
+.frame { position: relative; width: min(100cqw, 100cqh * 16 / 9); aspect-ratio: 16/9; }
+.frame[data-ratio=vertical] { width: min(100cqw, 100cqh * 9 / 16); aspect-ratio: 9/16; }
+video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+#play {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: clamp(12px, 3cqw, 28px);
+}
+#play svg {
+  width: clamp(48px, 7cqw, 64px);
+  height: auto;
+  padding: clamp(12px, 1.75cqw, 16px);
+  border-radius: 50%;
+  background: var(--canvas);
+  color: var(--ink);
+  outline: 1px solid rgba(255,255,255,.5);
+  transition: transform var(--motion);
+}
+#failure { position: absolute; padding: 8px 16px; background: var(--canvas); }
+#retry { color: var(--gold); }
+.caption, .formats { display: flex; align-items: center; }
+.caption { margin: 24px 0 12px; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+h1, h2, p { margin: 0; }
+h1 { font: 550 clamp(2rem, 3.8vw, 4rem)/1.08 var(--display); letter-spacing: -.008em; }
+.formats { max-width: 100%; background: var(--surface); border-radius: 8px; padding: 4px; font-size: var(--small); }
+.formats button { border-radius: var(--radius); padding: 0 16px; flex: 1 0 auto; }
+.formats span, time, summary, .specs { color: var(--muted); }
+.formats [aria-pressed=true] { background: var(--ink); color: var(--canvas); }
+.formats [aria-pressed=true] span { color: inherit; }
+.actions {
+  display: grid;
+  grid-template-columns: max-content max-content 1fr;
+  column-gap: 16px;
+  font-size: var(--small);
+  align-items: start;
+}
+#share, #download { grid-row: 1; z-index: 1; }
+#share { min-width: 5.5em; justify-content: flex-start; grid-column: 1; }
+#download { grid-column: 2; }
+details { grid-column: 1 / -1; grid-row: 1; }
+summary { list-style: none; display: flex; width: fit-content; margin-left: auto; }
+summary::-webkit-details-marker { display: none; }
+summary svg { transition: transform var(--motion); }
+details[open] summary svg { transform: rotate(180deg); }
+.specs {
+  padding-top: 16px;
+  border-top: var(--hairline);
+  font-size: var(--body);
+  font-weight: 500;
+}
+.specs p { margin-bottom: 8px; max-width: 65ch; }
+.specs a { margin-right: 16px; }
+#link { width: 100%; min-height: 44px; font: inherit; }
+h2 { font: 600 1.25rem/1.2 var(--display); letter-spacing: -.02em; margin-bottom: 16px; }
+.strip { display: grid; gap: 20px; }
+.film { display: grid; grid-template-columns: minmax(0, 1fr) auto; text-align: left; }
+.film img {
+  display: block;
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  transition: opacity var(--motion);
+}
+.film[aria-current=true] img { outline: 2px solid var(--gold); outline-offset: 2px; }
+.film[aria-current=true] span { color: var(--gold); }
+time { font-size: var(--small); }
+@media (max-width: 920px), (orientation: portrait) {
+  main { display: block; margin-top: 16px; }
+  nav { margin-top: 24px; border-top: var(--hairline); padding-top: 20px; }
+  .strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (orientation: portrait) {
+  .stage { height: min(calc((100vw - 2 * var(--edge)) * 16 / 9), max(240px, 100svh - 264px)); }
+}
+@container (aspect-ratio < 1) {
+  .frame[data-ratio=wide] #play {
+    height: calc(100% + 64px);
+    justify-content: center;
+    padding: 0;
+  }
+}
+@media (max-width: 680px) {
+  :root { --edge: 16px; }
+  header { min-height: 52px; gap: 12px; }
+  .brand { font-size: var(--small); gap: 8px; }
+  .brand svg { width: 24px; }
+  main { margin-top: 12px; }
+  .caption { margin: 16px 0 4px; gap: 12px; }
+  .formats { width: 100%; }
+  .formats button { padding: 0 4px; gap: 4px; flex: 1; flex-wrap: wrap; }
+  .actions { column-gap: 8px; }
+  .actions > *, summary { gap: 4px; }
+  .actions svg { width: 16px; }
+  .strip { display: flex; flex-direction: column; gap: 16px; }
+  .film { grid-template-columns: 32% minmax(0, 1fr) auto; gap: 12px; }
+  .film img { grid-column: 1; }
+  nav { margin-top: 12px; container-type: inline-size; }
+}
+@media (max-width: 369px) {
+  .stage { height: min(calc((100vw - 32px) * 16 / 9), max(220px, 100svh - 296px)); }
+  header { gap: 8px; }
+  .brand { letter-spacing: .05em; }
+}
+@media (max-width: 680px) {
+  @container (width < 16rem) {
+    .film { grid-template-columns: 32% minmax(0, 1fr); gap: 4px 12px; }
+    .film img { grid-row: 1 / 3; }
+    .film time { grid-column: 2; }
+  }
+}
+@container (width < 21.25rem) {
+  details { grid-row: 2; }
+  summary { margin-left: 0; }
+}
+@container (width < 13rem) {
+  .actions { display: flex; flex-wrap: wrap; }
+  .formats { flex-direction: column; }
+  .formats button { width: 100%; }
+}
+@media (hover: hover) and (pointer: fine) {
+  button:hover, a:hover, summary:hover { color: var(--gold); }
+  .formats [aria-pressed=true]:hover { color: var(--canvas); }
+  .film:hover img { opacity: .82; }
+  #play:hover svg { transform: scale(1.08); background: var(--ink); color: var(--canvas); }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+</style>
 </head>
 <body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 22 8 2h5L5 22zm9 0 8-20h5l-8 20zm9 0 8-20h5l-8 20z"/></svg>Screening Room</div>
+    <span>3 spots</span>
+    <button id="install" hidden>Install</button>
+  </header>
   <main>
-    <header class="hero">
-      <div>
-        <span class="badge">GLOBAL CDN · 3 60 FPS APPROVED · ALWAYS ONLINE</span>
-        <h1>Approved Commercials Hub</h1>
-        <p class="sub">Always-on 60 fps Cinema-Smooth commercial screening library. Every spot is rendered at native 60.000 fps CFR with continuous sub-pixel scrolling, 180° shutter blur, disjoint push-slides, -14.0 LUFS-I mastered audio, and passes an Independent Blind Video Director (&gt;= 9.00/10 Wide &amp; Vertical, 0 Blocker / 0 Major).</p>
-      </div>
-      <div class="hero-actions">
-        <button class="btn primary" id="installBtn" type="button">+ Install App</button>
-        <button class="btn subtle" id="copyBtn" type="button">Copy Hub Link</button>
-        <a class="btn" href="FINAL-VIDEOS-INDEX.md">Markdown Index</a>
-        <a class="btn subtle" href="catalog.json">JSON</a>
-      </div>
-    </header>
-
-    <div class="install-tip hidden" id="installTip">
-      <strong>Pin for 1-tap access anywhere:</strong> On Android Chrome tap <strong>⋮ → Add to Home screen / Install app</strong>. On desktop Chrome/Edge click the <strong>Install</strong> icon in the address bar.
-    </div>
-
-    <div class="toolbar">
-      <nav class="jump" aria-label="Jump to commercial">
-        <a href="#highly-nailed-v03_00">★ Highly Nailed v03_00</a><a href="#call-daniel-v02_02">★ Call Daniel v02_02</a><a href="#packout-v10_00">★ Packout v10_00</a>
-      </nav>
-    </div>
-
-    
-    <section class="project featured" id="highly-nailed-v03_00">
-      <div class="proj-head">
-        <div>
-          <h2>★ Highly Nailed Commercial — v03_00</h2>
-          <div class="proj-meta">20.000s · 60.000 fps CFR (1,200 frames) · 4 continuous sub-pixel scrolls w/ 180° shutter blur · 6/6 disjoint push-slides · -14.0 LUFS-I · -2.3 dBTP</div>
+    <section aria-labelledby="title">
+      <div class="stage">
+        <div class="frame">
+          <video playsinline preload="none" poster="posters/highly-nailed-v03_00-vertical.jpg"></video>
+          <button id="play" aria-label="Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M7 4.8Q7 3 8.6 4L21 11.2q1.3.8 0 1.6L8.6 20Q7 21 7 19.2Z"/></svg>
+          </button>
         </div>
-        <div class="proj-right">
-          <button class="btn subtle copy-section" type="button" data-copy="https://infernotrades.github.io/commercials-hub/#highly-nailed-v03_00">Share Link</button>
-          <span class="badge">60 FPS APPROVED · LATEST</span>
+        <div id="failure" hidden role="alert">Playback unavailable. <button id="retry">Try again</button></div>
+      </div>
+      <div class="caption">
+        <h1 id="title" aria-live="polite">Highly Nailed</h1>
+        <div class="formats" role="group" aria-label="Format">
+          <button data-format="vertical"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2" rx="1.5" width="9" height="16"/></svg>Vertical <span>9:16</span></button>
+          <button data-format="wide"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="5.5" rx="1.5" width="16" height="9"/></svg>Wide <span>16:9</span></button>
         </div>
       </div>
-      <p class="compare-note">60 fps luxury editorial cut: Lookbook &amp; Level 333 cherry/tortoiseshell macro storefront continuity, physical 40-frame Gel-X FitPlate accordion, persistent dark-velvet DEMO badge across all 555 booking frames, live synthetic character typing, 19-frame 60 fps spinner, 100%-solid off-stage handset sweep, centered End Card with unclipped radial glow and 102 stationary hold frames.</p>
-      <div class="grid">
-        
-    <article class="card">
-      <div class="card-head">
-        <h3>Vertical (1080×1920 @ 60 fps · Reels / Shorts)</h3>
-        <span class="score">9.89 / 10</span>
+      <div class="actions">
+        <button id="share"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 12V2m-4 4 4-4 4 4M5 9H3v8h14V9h-2"/></svg><span aria-live="polite">Share</span></button>
+        <a id="download" download><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>Download</a>
+        <details>
+          <summary>Specs &amp; 0.5x Slow-Mo <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></summary>
+          <div class="specs">
+            <p id="meta"></p><p id="specs"></p>
+            <a id="slowVertical" target="_blank" rel="noopener">Vertical 0.5x</a>
+            <a id="slowWide" target="_blank" rel="noopener">Wide 0.5x</a>
+          </div>
+        </details>
       </div>
-      <video class="vertical" controls playsinline preload="metadata" src="media/highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4"></video>
-      <div class="meta">
-        <span>1080×1920 @ 60 fps · H.264 High L4.2</span>
-        <div class="actions">
-          <a class="btn subtle" href="media/highly-nailed/v03_00/highly-nailed_v03_00_vertical_transitions_slowmo.mp4" target="_blank" rel="noopener">0.5× Slow-Mo</a>
-          <a class="btn" href="media/highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </article>
-        
-    <article class="card">
-      <div class="card-head">
-        <h3>Wide (1920×1080 @ 60 fps · YouTube / Web)</h3>
-        <span class="score">9.88 / 10</span>
-      </div>
-      <video class="" controls playsinline preload="metadata" src="media/highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4"></video>
-      <div class="meta">
-        <span>1920×1080 @ 60 fps · H.264 High L4.2</span>
-        <div class="actions">
-          <a class="btn subtle" href="media/highly-nailed/v03_00/highly-nailed_v03_00_wide_transitions_slowmo.mp4" target="_blank" rel="noopener">0.5× Slow-Mo</a>
-          <a class="btn" href="media/highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </article>
-      </div>
+      <input id="link" readonly hidden aria-label="Copy this link">
     </section>
-    <section class="project featured" id="call-daniel-v02_02">
-      <div class="proj-head">
-        <div>
-          <h2>★ Call Daniel Commercial — v02_02</h2>
-          <div class="proj-meta">20.000s · 60.000 fps CFR (1,200 frames) · 65%–87% directional shutter blur · 0 flipbook jumps · -14.0 LUFS-I · -2.3 dBTP</div>
-        </div>
-        <div class="proj-right">
-          <button class="btn subtle copy-section" type="button" data-copy="https://infernotrades.github.io/commercials-hub/#call-daniel-v02_02">Share Link</button>
-          <span class="badge">60 FPS APPROVED · LATEST</span>
-        </div>
+    <nav aria-label="Reel">
+      <h2>Reel</h2>
+      <div class="strip">
+        <button class="film" data-film="highly-nailed-v03_00">
+          <img src="posters/highly-nailed-v03_00-wide.jpg" width="320" height="180" alt="">
+          <span>Highly Nailed</span><time>0:20</time>
+        </button>
+        <button class="film" data-film="call-daniel-v02_02">
+          <img src="posters/call-daniel-v02_02-wide.jpg" width="320" height="180" alt="">
+          <span>Call Daniel</span><time>0:20</time>
+        </button>
+        <button class="film" data-film="packout-v10_00">
+          <img src="posters/packout-v10_00-wide.jpg" width="320" height="180" alt="">
+          <span>Packout</span><time>0:20</time>
+        </button>
       </div>
-      <p class="compare-note">60 fps cinema-smooth cut: continuous floating-point full-page scrolling beneath locked sticky chrome, live character-by-character synthetic DEMO typing with active caret, 60 fps rotating spinner, disjoint clipped push-slides, 100%-solid off-stage handset sweep, centered Vertical End Card (150px symmetric margins), and unclipped radial logo glow.</p>
-      <div class="grid">
-        
-    <article class="card">
-      <div class="card-head">
-        <h3>Vertical (1080×1920 @ 60 fps · Reels / Shorts)</h3>
-        <span class="score">9.83 / 10</span>
-      </div>
-      <video class="vertical" controls playsinline preload="metadata" src="media/call-daniel/v02_02/call-daniel_v02_02_vertical.mp4"></video>
-      <div class="meta">
-        <span>1080×1920 @ 60 fps · H.264 High L4.2</span>
-        <div class="actions">
-          <a class="btn subtle" href="media/call-daniel/v02_02/call-daniel_v02_02_vertical_transitions_slowmo.mp4" target="_blank" rel="noopener">0.5× Slow-Mo</a>
-          <a class="btn" href="media/call-daniel/v02_02/call-daniel_v02_02_vertical.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </article>
-        
-    <article class="card">
-      <div class="card-head">
-        <h3>Wide (1920×1080 @ 60 fps · YouTube / Web)</h3>
-        <span class="score">9.80 / 10</span>
-      </div>
-      <video class="" controls playsinline preload="metadata" src="media/call-daniel/v02_02/call-daniel_v02_02_wide.mp4"></video>
-      <div class="meta">
-        <span>1920×1080 @ 60 fps · H.264 High L4.2</span>
-        <div class="actions">
-          <a class="btn subtle" href="media/call-daniel/v02_02/call-daniel_v02_02_wide_transitions_slowmo.mp4" target="_blank" rel="noopener">0.5× Slow-Mo</a>
-          <a class="btn" href="media/call-daniel/v02_02/call-daniel_v02_02_wide.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </article>
-      </div>
-    </section>
-    <section class="project featured" id="packout-v10_00">
-      <div class="proj-head">
-        <div>
-          <h2>★ Packout Commercial — v10_00</h2>
-          <div class="proj-meta">20.000s · 60.000 fps CFR (1,200 frames) · 50f continuous Review PDF scroll w/ 180° shutter blur · 7/7 disjoint push-slides · -14.0 LUFS-I · -2.7 dBTP</div>
-        </div>
-        <div class="proj-right">
-          <button class="btn subtle copy-section" type="button" data-copy="https://infernotrades.github.io/commercials-hub/#packout-v10_00">Share Link</button>
-          <span class="badge">60 FPS APPROVED · LATEST</span>
-        </div>
-      </div>
-      <p class="compare-note">60 fps cinema-smooth cut: BOX DT1 Red pot restoration continuity from offline capture -&gt; sync queue -&gt; review PDF, 7-step live character typing with pulsing caret, 60 fps rotating sync/export spinners, 7/7 strictly disjoint clipped push-slides beneath locked sticky chrome, 100%-solid off-stage handset sweep, symmetric centered End Card with unclipped radial glow and 103 stationary hold frames.</p>
-      <div class="grid">
-        
-    <article class="card">
-      <div class="card-head">
-        <h3>Vertical (1080×1920 @ 60 fps · Reels / Shorts)</h3>
-        <span class="score">9.82 / 10</span>
-      </div>
-      <video class="vertical" controls playsinline preload="metadata" src="media/packout/v10_00/packout_v10_00_vertical.mp4"></video>
-      <div class="meta">
-        <span>1080×1920 @ 60 fps · H.264 High L4.2</span>
-        <div class="actions">
-          <a class="btn subtle" href="media/packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4" target="_blank" rel="noopener">0.5× Slow-Mo</a>
-          <a class="btn" href="media/packout/v10_00/packout_v10_00_vertical.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </article>
-        
-    <article class="card">
-      <div class="card-head">
-        <h3>Wide (1920×1080 @ 60 fps · YouTube / Web)</h3>
-        <span class="score">9.75 / 10</span>
-      </div>
-      <video class="" controls playsinline preload="metadata" src="media/packout/v10_00/packout_v10_00_wide.mp4"></video>
-      <div class="meta">
-        <span>1920×1080 @ 60 fps · H.264 High L4.2</span>
-        <div class="actions">
-          <a class="btn subtle" href="media/packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4" target="_blank" rel="noopener">0.5× Slow-Mo</a>
-          <a class="btn" href="media/packout/v10_00/packout_v10_00_wide.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </article>
-      </div>
-    </section>
-
-    <footer class="foot">
-      <strong>Always-On Hosting:</strong> Hosted statically on GitHub Pages global CDN — works from any phone or computer with zero VPN or local server dependency. Updated <code>2026-12-27T18:48:00-08:00</code>.
-    </footer>
+    </nav>
   </main>
+  <script type="application/json" id="films">[{"id":"highly-nailed-v03_00","title":"Highly Nailed","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#highly-nailed-v03_00","specs":"20.000s · 60.000 fps CFR (1,200 frames) · 4 continuous sub-pixel scrolls w/ 180° shutter blur · 6/6 disjoint push-slides · -14.0 LUFS-I · -2.3 dBTP","vertical":{"src":"media/highly-nailed/v03_00/highly-nailed_v03_00_vertical.mp4","poster":"posters/highly-nailed-v03_00-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/highly-nailed/v03_00/highly-nailed_v03_00_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/highly-nailed/v03_00/highly-nailed_v03_00_wide.mp4","poster":"posters/highly-nailed-v03_00-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/highly-nailed/v03_00/highly-nailed_v03_00_wide_transitions_slowmo.mp4"}},{"id":"call-daniel-v02_02","title":"Call Daniel","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#call-daniel-v02_02","specs":"20.000s · 60.000 fps CFR (1,200 frames) · 65%–87% directional shutter blur · 0 flipbook jumps · -14.0 LUFS-I · -2.3 dBTP","vertical":{"src":"media/call-daniel/v02_02/call-daniel_v02_02_vertical.mp4","poster":"posters/call-daniel-v02_02-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/call-daniel/v02_02/call-daniel_v02_02_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/call-daniel/v02_02/call-daniel_v02_02_wide.mp4","poster":"posters/call-daniel-v02_02-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/call-daniel/v02_02/call-daniel_v02_02_wide_transitions_slowmo.mp4"}},{"id":"packout-v10_00","title":"Packout","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#packout-v10_00","specs":"20.000s · 60.000 fps CFR (1,200 frames) · 50f continuous Review PDF scroll w/ 180° shutter blur · 7/7 disjoint push-slides · -14.0 LUFS-I · -2.7 dBTP","vertical":{"src":"media/packout/v10_00/packout_v10_00_vertical.mp4","poster":"posters/packout-v10_00-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/packout/v10_00/packout_v10_00_wide.mp4","poster":"posters/packout-v10_00-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4"}}]</script>
   <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
-    }
+const $ = selector => document.querySelector(selector);
+const films = JSON.parse($('#films').textContent);
+const install = $('#install');
+const standalone = matchMedia('(display-mode: standalone)');
+let promptEvent;
 
-    let deferredPrompt = null;
-    const installBtn = document.getElementById('installBtn');
-    const installTip = document.getElementById('installTip');
-    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-    if (isStandalone && installBtn) installBtn.classList.add('hidden');
+window.addEventListener('beforeinstallprompt', event => {
+  if (standalone.matches || navigator.standalone) return;
+  event.preventDefault();
+  promptEvent = event;
+  install.hidden = false;
+});
+window.addEventListener('appinstalled', () => {
+  promptEvent = null;
+  install.hidden = true;
+});
+install.onclick = () => {
+  install.hidden = true;
+  promptEvent?.prompt();
+  promptEvent = null;
+};
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredPrompt = e;
-      if (installBtn) installBtn.classList.remove('hidden');
+if (films.length) {
+  const video = $('video');
+  const play = $('#play');
+  const failure = $('#failure');
+  const share = $('#share span');
+  const formats = document.querySelectorAll('[data-format]');
+  const entries = document.querySelectorAll('[data-film]');
+  const portrait = matchMedia('(orientation: portrait)');
+  const defaultFormat = () => portrait.matches ? 'vertical' : 'wide';
+  const linked = () => films.find(f => '#' + f.id === location.hash) || films[0];
+  let film = linked();
+  let format = defaultFormat();
+  let manualFormat = false;
+  let feedback;
+  let revision = 0;
+
+  function failed() {
+    video.controls = false;
+    play.hidden = true;
+    failure.hidden = false;
+  }
+
+  function start() {
+    if (!navigator.onLine) return failed();
+    const current = revision;
+    play.hidden = true;
+    video.controls = true;
+    video.play().catch(error => {
+      if (revision !== current || error.name === 'AbortError') return;
+      if (error.name === 'NotAllowedError') {
+        video.controls = false;
+        play.hidden = false;
+      } else failed();
     });
-    window.addEventListener('appinstalled', () => {
-      deferredPrompt = null;
-      if (installBtn) installBtn.classList.add('hidden');
-      if (installTip) installTip.classList.add('hidden');
-    });
-    if (installBtn) {
-      installBtn.addEventListener('click', async () => {
-        if (deferredPrompt) {
-          deferredPrompt.prompt();
-          await deferredPrompt.userChoice.catch(() => {});
-          deferredPrompt = null;
-        } else if (installTip) {
-          installTip.classList.toggle('hidden');
-        }
-      });
-    }
+  }
 
-    async function copyText(btn, text, fallbackLabel) {
-      try {
-        await navigator.clipboard.writeText(text);
-        const prev = btn.textContent;
-        btn.textContent = 'Copied!';
-        setTimeout(() => { btn.textContent = prev; }, 1500);
-      } catch {
-        btn.textContent = fallbackLabel || text;
-      }
+  function load(position = 0, resume = false) {
+    revision++;
+    const file = film[format];
+    failure.hidden = true;
+    video.pause();
+    video.controls = position > 0;
+    play.hidden = video.controls;
+    video.poster = file.poster;
+    video.preload = position ? 'auto' : 'none';
+    if (navigator.onLine) video.src = file.src;
+    else {
+      video.removeAttribute('src');
+      video.load();
     }
+    video.setAttribute('aria-label', film.title + ', ' + format);
+    play.setAttribute('aria-label', 'Play ' + film.title);
+    $('.frame').dataset.ratio = format;
+    $('#title').textContent = film.title;
+    $('#download').href = file.src;
+    $('#meta').textContent = file.meta;
+    $('#specs').textContent = film.specs;
+    for (const [id, source] of [['#slowVertical', film.vertical], ['#slowWide', film.wide]]) {
+      $(id).hidden = !source.slow;
+      if (source.slow) $(id).href = source.slow;
+    }
+    for (const entry of entries) entry.setAttribute('aria-current', entry.dataset.film === film.id);
+    for (const button of formats) button.setAttribute('aria-pressed', button.dataset.format === format);
+    // A pending seek is applied as soon as the new source has metadata.
+    if (position && navigator.onLine) video.currentTime = position;
+    if (resume) start();
+  }
 
-    const copyBtn = document.getElementById('copyBtn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', () => copyText(copyBtn, 'https://infernotrades.github.io/commercials-hub/', 'Copy Hub Link'));
+  function changeFormat(next) {
+    if (next === format) return;
+    format = next;
+    load(video.ended ? 0 : video.currentTime, !video.paused && !video.ended);
+  }
+
+  function select(next) {
+    if (film !== next) {
+      film = next;
+      $('details').open = false;
+      $('#link').hidden = true;
+      share.textContent = 'Share';
+      load();
     }
-    document.querySelectorAll('.copy-section').forEach((btn) => {
-      btn.addEventListener('click', () => copyText(btn, btn.dataset.copy, 'Share Link'));
-    });
-  </script>
+    if ($('.stage').getBoundingClientRect().top < 0) {
+      window.scrollTo({ top: 0 });
+      (play.hidden ? video : play).focus({ preventScroll: true });
+    }
+  }
+
+  for (const entry of entries) entry.onclick = () => {
+    const next = films.find(f => f.id === entry.dataset.film);
+    if (next !== film) history.pushState(null, '', '#' + next.id);
+    select(next);
+  };
+  window.addEventListener('hashchange', () => select(linked()));
+  for (const button of formats) button.onclick = () => {
+    manualFormat = true;
+    changeFormat(button.dataset.format);
+  };
+  portrait.addEventListener('change', () => {
+    if (!manualFormat) changeFormat(defaultFormat());
+  });
+
+  window.addEventListener('online', () => {
+    if (!video.hasAttribute('src')) load();
+  });
+  video.onerror = failed;
+  play.onclick = () => {
+    start();
+    video.focus({ preventScroll: true });
+  };
+  $('#retry').onclick = () => load(0, true);
+  $('#share').onclick = async () => {
+    const target = film;
+    try {
+      await navigator.clipboard.writeText(target.link);
+      if (target !== film) return;
+      $('#link').hidden = true;
+      share.textContent = 'Copied';
+      clearTimeout(feedback);
+      feedback = setTimeout(() => { share.textContent = 'Share'; }, 1600);
+    } catch {
+      if (target !== film) return;
+      const field = $('#link');
+      field.hidden = false;
+      field.value = target.link;
+      field.focus();
+      field.select();
+    }
+  };
+  load();
+}
+</script>
 </body>
 </html>
