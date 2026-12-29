@@ -1,4 +1,4 @@
-const cacheName = 'commercials-hub-65ecddc33007';
+const cacheName = 'commercials-hub-a4ff91e0904d';
 const assets = [
   "./",
   "manifest.webmanifest",
@@ -12,8 +12,8 @@ const assets = [
   "posters/exit-liquidity-v02_02-wide.jpg",
   "posters/torta-pounder-v02_01-vertical.jpg",
   "posters/torta-pounder-v02_01-wide.jpg",
-  "posters/packout-v10_00-vertical.jpg",
-  "posters/packout-v10_00-wide.jpg"
+  "posters/packout-v11_03-vertical.jpg",
+  "posters/packout-v11_03-wide.jpg"
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(assets)).then(() => self.skipWaiting()));

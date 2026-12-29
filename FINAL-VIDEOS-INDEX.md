@@ -4,7 +4,7 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-29T00:04:00-08:00
+Updated 2026-12-29T00:19:00-08:00
 
 ## [Christmas Game Night](https://infernotrades.github.io/commercials-hub/#family-game-v01_01) (v01_01)
 
@@ -36,12 +36,12 @@ Updated 2026-12-29T00:04:00-08:00
 - [wide MP4](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/torta-pounder/v02_01/torta-pounder_v02_01_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/torta-pounder-v02_01-wide.jpg)
   - SHA-256: `abbdc7a5109a294cbaca052ac462c7ec656ed33ed5eac57039d51004d4da8ac4`
 
-## [Packout](https://infernotrades.github.io/commercials-hub/#packout-v10_00) (v10_00)
+## [Packout](https://infernotrades.github.io/commercials-hub/#packout-v11_03) (v11_03)
 
-- Scores: Vertical 9.82/10 · Wide 9.75/10 (2.95/3.00 Vertical & 2.94/3.00 Wide Motion Fluidity, 0 Blocker / 0 Major)
-- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 50f continuous Review PDF scroll w/ 180° shutter blur · 7/7 disjoint push-slides · -14.0 LUFS-I · -2.7 dBTP
-- Notes: 60 fps cinema-smooth cut: BOX DT1 Red pot restoration continuity from offline capture -> sync queue -> review PDF, 7-step live character typing with pulsing caret, 60 fps rotating sync/export spinners, 7/7 strictly disjoint clipped push-slides beneath locked sticky chrome, 100%-solid off-stage handset sweep, symmetric centered End Card with unclipped radial glow and 103 stationary hold frames.
-- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/packout-v10_00-vertical.jpg)
-  - SHA-256: `85319d3b3edcdaea6b1713960fb739a077a2ca8a23fd455c0346b18bdfb129a4`
-- [wide MP4](https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/packout-v10_00-wide.jpg)
-  - SHA-256: `8c2b2ac51247d016cec1d9ac3c80b556d85f19c0072062db5f802d69d0fb31d8`
+- Scores: Vertical 9.64/10 · Wide 9.59/10 (9.80–9.85 Symmetry & Audio, 9.70 Vertical Authenticity/PDF, 0 Blocker / 0 Major)
+- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · full-bleed field-to-office restoration commercial · -14.0 LUFS-I · -1.94 dBTP
+- Notes: Full-bleed 60 fps restoration field commercial: tense dark-basement hook ('200 BOXES. ZERO SIGNAL. WHERE'S THE RED POT?') with silence drop, live open-box DT1 Dutch oven macro snap, continuous directional-blur whip transitions, opaque offline Upload Status modal sheet, 3-artifact sync confirmation, enlarged Pack-Out Inventory review PDF, industrial percussion score, and bit-exact 102-frame PACKOUT End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/packout/v11_03/packout_v11_03_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/packout/v11_03/packout_v11_03_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/packout-v11_03-vertical.jpg)
+  - SHA-256: `6eb55faad430e3b1bb62a1459a071dd966df16583a9e88ab448fefd57d3fe58d`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/packout/v11_03/packout_v11_03_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/packout/v11_03/packout_v11_03_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/packout-v11_03-wide.jpg)
+  - SHA-256: `abcc2d734949a63eab536de5c98965019fb2d8d4a1ba45022bca002a297bf410`
