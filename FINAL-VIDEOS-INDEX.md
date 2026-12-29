@@ -4,7 +4,17 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-28T23:12:00-08:00
+Updated 2026-12-29T00:04:00-08:00
+
+## [Christmas Game Night](https://infernotrades.github.io/commercials-hub/#family-game-v01_01) (v01_01)
+
+- Scores: Wide 9.57/10 · Vertical 9.45/10 (9.70 Motion & Audio, 9.60 Wide Visual Craft, 0 Blocker / 0 Major)
+- Specs: 21.000s · 60.000 fps CFR (1,260 frames) · HyperFrames + GSAP 60fps party-game spot w/ live host VO · -14.2 LUFS-I · -2.7 dBTP
+- Notes: Full-bleed 60 fps festive lodge commercial: cozy fireplace cold open ('ONE TV. EVERYONE'S PHONE. ZERO APPS. PURE CHAOS.'), 20 illustrated Lodge Characters across two crisp grids, interactive Christmas Quips phone-ballot -> TV reveal, live stroke-by-stroke Sketch & Guess drawing, Christmas Trivia, Gift Shop Guess ($125 vs $129), Read the Room counter-arc scoreboard overtake, red gift-wrap paper swipe, and glowing night-cabin End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/family-game/v01_01/family-game_v01_01_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/family-game/v01_01/family-game_v01_01_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/family-game-v01_01-vertical.jpg)
+  - SHA-256: `72e788d3071230e5d07e87be6d1542ff329b5bc14855a4ba40423ed54c4170ad`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/family-game/v01_01/family-game_v01_01_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/family-game/v01_01/family-game_v01_01_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/family-game-v01_01-wide.jpg)
+  - SHA-256: `82433b2383a5e1870607a4035d449e9342aaca421d11b9e23cea00fb4929163e`
 
 ## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v02_02) (v02_02)
 

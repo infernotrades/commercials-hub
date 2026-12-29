@@ -259,14 +259,14 @@ time { font-size: var(--small); }
 <body>
   <header>
     <div class="brand"><svg viewBox="0 0 32 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 22 8 2h5L5 22zm9 0 8-20h5l-8 20zm9 0 8-20h5l-8 20z"/></svg>Screening Room</div>
-    <span>3 spots</span>
+    <span>4 spots</span>
     <button id="install" hidden>Install</button>
   </header>
   <main>
     <section aria-labelledby="title">
       <div class="stage">
         <div class="frame">
-          <video playsinline preload="none" poster="posters/exit-liquidity-v02_02-vertical.jpg"></video>
+          <video playsinline preload="none" poster="posters/family-game-v01_01-vertical.jpg"></video>
           <button id="play" aria-label="Play">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M7 4.8Q7 3 8.6 4L21 11.2q1.3.8 0 1.6L8.6 20Q7 21 7 19.2Z"/></svg>
           </button>
@@ -274,7 +274,7 @@ time { font-size: var(--small); }
         <div id="failure" hidden role="alert">Playback unavailable. <button id="retry">Try again</button></div>
       </div>
       <div class="caption">
-        <h1 id="title" aria-live="polite">Exit Liquidity</h1>
+        <h1 id="title" aria-live="polite">Christmas Game Night</h1>
         <div class="formats" role="group" aria-label="Format">
           <button data-format="vertical"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2" rx="1.5" width="9" height="16"/></svg>Vertical <span>9:16</span></button>
           <button data-format="wide"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="5.5" rx="1.5" width="16" height="9"/></svg>Wide <span>16:9</span></button>
@@ -297,6 +297,10 @@ time { font-size: var(--small); }
     <nav aria-label="Reel">
       <h2>Reel</h2>
       <div class="strip">
+        <button class="film" data-film="family-game-v01_01">
+          <img src="posters/family-game-v01_01-wide.jpg" width="320" height="180" alt="">
+          <span>Christmas Game Night</span><time>0:21</time>
+        </button>
         <button class="film" data-film="exit-liquidity-v02_02">
           <img src="posters/exit-liquidity-v02_02-wide.jpg" width="320" height="180" alt="">
           <span>Exit Liquidity</span><time>0:22</time>
@@ -312,7 +316,7 @@ time { font-size: var(--small); }
       </div>
     </nav>
   </main>
-  <script type="application/json" id="films">[{"id":"exit-liquidity-v02_02","title":"Exit Liquidity","duration":"0:22","link":"https://infernotrades.github.io/commercials-hub/#exit-liquidity-v02_02","specs":"22.000s · 60.000 fps CFR (1,320 frames) · full-bleed synthwave arcade trailer w/ 0.35x slow-mo dodge · -14.00 LUFS-I · -2.12 dBTP","vertical":{"src":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical.mp4","poster":"posters/exit-liquidity-v02_02-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide.mp4","poster":"posters/exit-liquidity-v02_02-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide_transitions_slowmo.mp4"}},{"id":"torta-pounder-v02_01","title":"Torta Pounder","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#torta-pounder-v02_01","specs":"20.000s · 60.000 fps CFR (1,200 frames) · full-bleed 3-act comic trailer w/ 0.35x cup-occluded slow-mo · -14.01 LUFS-I · -2.75 dBTP","vertical":{"src":"media/torta-pounder/v02_01/torta-pounder_v02_01_vertical.mp4","poster":"posters/torta-pounder-v02_01-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/torta-pounder/v02_01/torta-pounder_v02_01_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/torta-pounder/v02_01/torta-pounder_v02_01_wide.mp4","poster":"posters/torta-pounder-v02_01-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/torta-pounder/v02_01/torta-pounder_v02_01_wide_transitions_slowmo.mp4"}},{"id":"packout-v10_00","title":"Packout","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#packout-v10_00","specs":"20.000s · 60.000 fps CFR (1,200 frames) · 50f continuous Review PDF scroll w/ 180° shutter blur · 7/7 disjoint push-slides · -14.0 LUFS-I · -2.7 dBTP","vertical":{"src":"media/packout/v10_00/packout_v10_00_vertical.mp4","poster":"posters/packout-v10_00-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/packout/v10_00/packout_v10_00_wide.mp4","poster":"posters/packout-v10_00-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4"}}]</script>
+  <script type="application/json" id="films">[{"id":"family-game-v01_01","title":"Christmas Game Night","duration":"0:21","link":"https://infernotrades.github.io/commercials-hub/#family-game-v01_01","specs":"21.000s · 60.000 fps CFR (1,260 frames) · HyperFrames + GSAP 60fps party-game spot w/ live host VO · -14.2 LUFS-I · -2.7 dBTP","vertical":{"src":"media/family-game/v01_01/family-game_v01_01_vertical.mp4","poster":"posters/family-game-v01_01-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/family-game/v01_01/family-game_v01_01_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/family-game/v01_01/family-game_v01_01_wide.mp4","poster":"posters/family-game-v01_01-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/family-game/v01_01/family-game_v01_01_wide_transitions_slowmo.mp4"}},{"id":"exit-liquidity-v02_02","title":"Exit Liquidity","duration":"0:22","link":"https://infernotrades.github.io/commercials-hub/#exit-liquidity-v02_02","specs":"22.000s · 60.000 fps CFR (1,320 frames) · full-bleed synthwave arcade trailer w/ 0.35x slow-mo dodge · -14.00 LUFS-I · -2.12 dBTP","vertical":{"src":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical.mp4","poster":"posters/exit-liquidity-v02_02-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide.mp4","poster":"posters/exit-liquidity-v02_02-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide_transitions_slowmo.mp4"}},{"id":"torta-pounder-v02_01","title":"Torta Pounder","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#torta-pounder-v02_01","specs":"20.000s · 60.000 fps CFR (1,200 frames) · full-bleed 3-act comic trailer w/ 0.35x cup-occluded slow-mo · -14.01 LUFS-I · -2.75 dBTP","vertical":{"src":"media/torta-pounder/v02_01/torta-pounder_v02_01_vertical.mp4","poster":"posters/torta-pounder-v02_01-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/torta-pounder/v02_01/torta-pounder_v02_01_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/torta-pounder/v02_01/torta-pounder_v02_01_wide.mp4","poster":"posters/torta-pounder-v02_01-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/torta-pounder/v02_01/torta-pounder_v02_01_wide_transitions_slowmo.mp4"}},{"id":"packout-v10_00","title":"Packout","duration":"0:20","link":"https://infernotrades.github.io/commercials-hub/#packout-v10_00","specs":"20.000s · 60.000 fps CFR (1,200 frames) · 50f continuous Review PDF scroll w/ 180° shutter blur · 7/7 disjoint push-slides · -14.0 LUFS-I · -2.7 dBTP","vertical":{"src":"media/packout/v10_00/packout_v10_00_vertical.mp4","poster":"posters/packout-v10_00-vertical.jpg","meta":"1080×1920 @ 60 fps · H.264 High L4.2","slow":"media/packout/v10_00/packout_v10_00_vertical_transitions_slowmo.mp4"},"wide":{"src":"media/packout/v10_00/packout_v10_00_wide.mp4","poster":"posters/packout-v10_00-wide.jpg","meta":"1920×1080 @ 60 fps · H.264 High L4.2","slow":"media/packout/v10_00/packout_v10_00_wide_transitions_slowmo.mp4"}}]</script>
   <script>
 const $ = selector => document.querySelector(selector);
 const films = JSON.parse($('#films').textContent);

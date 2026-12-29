@@ -3,8 +3,46 @@
   "subtitle": "Always-on 60 fps full-bleed cinema commercials & game trailers. Native 60.000 fps CFR, 3-act original audio mastered to -14.0 LUFS-I, and verified by an independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
-  "updatedAt": "2026-12-28T23:12:00-08:00",
+  "updatedAt": "2026-12-29T00:04:00-08:00",
   "items": [
+    {
+      "id": "family-game-v01_01",
+      "shortLabel": "Christmas Game Night v01_01",
+      "displayTitle": "Christmas Game Night",
+      "durationSeconds": 21,
+      "title": "Christmas Game Night Commercial",
+      "version": "v01_01",
+      "badge": "HYPERFRAMES 60 FPS · APPROVED",
+      "scoresSummary": "Wide 9.57/10 · Vertical 9.45/10 (9.70 Motion & Audio, 9.60 Wide Visual Craft, 0 Blocker / 0 Major)",
+      "specs": "21.000s · 60.000 fps CFR (1,260 frames) · HyperFrames + GSAP 60fps party-game spot w/ live host VO · -14.2 LUFS-I · -2.7 dBTP",
+      "notes": "Full-bleed 60 fps festive lodge commercial: cozy fireplace cold open ('ONE TV. EVERYONE'S PHONE. ZERO APPS. PURE CHAOS.'), 20 illustrated Lodge Characters across two crisp grids, interactive Christmas Quips phone-ballot -> TV reveal, live stroke-by-stroke Sketch & Guess drawing, Christmas Trivia, Gift Shop Guess ($125 vs $129), Read the Room counter-arc scoreboard overtake, red gift-wrap paper swipe, and glowing night-cabin End Card.",
+      "files": {
+        "vertical": {
+          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
+          "score": "9.45 / 10",
+          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
+          "path": "family-game/v01_01/family-game_v01_01_vertical.mp4",
+          "sha256": "72e788d3071230e5d07e87be6d1542ff329b5bc14855a4ba40423ed54c4170ad",
+          "posterAt": 19
+        },
+        "wide": {
+          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
+          "score": "9.57 / 10",
+          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
+          "path": "family-game/v01_01/family-game_v01_01_wide.mp4",
+          "sha256": "82433b2383a5e1870607a4035d449e9342aaca421d11b9e23cea00fb4929163e",
+          "posterAt": 19
+        },
+        "slowmoVertical": {
+          "path": "family-game/v01_01/family-game_v01_01_vertical_transitions_slowmo.mp4",
+          "sha256": "561cd2b00e08838ebabf03b35a0d167cc7edb6eb8633a2de6aafef6d12bfbf57"
+        },
+        "slowmoWide": {
+          "path": "family-game/v01_01/family-game_v01_01_wide_transitions_slowmo.mp4",
+          "sha256": "277a87d98c4a3b745b0a45db696d954057fd30d05a5859c33a93573eb4b612c5"
+        }
+      }
+    },
     {
       "id": "exit-liquidity-v02_02",
       "shortLabel": "Exit Liquidity v02_02",
