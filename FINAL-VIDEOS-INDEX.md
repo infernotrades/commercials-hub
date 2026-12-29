@@ -4,7 +4,7 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-29T00:19:00-08:00
+Updated 2026-12-29T00:36:00-08:00
 
 ## [Christmas Game Night](https://infernotrades.github.io/commercials-hub/#family-game-v01_01) (v01_01)
 
@@ -16,15 +16,15 @@ Updated 2026-12-29T00:19:00-08:00
 - [wide MP4](https://infernotrades.github.io/commercials-hub/media/family-game/v01_01/family-game_v01_01_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/family-game/v01_01/family-game_v01_01_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/family-game-v01_01-wide.jpg)
   - SHA-256: `82433b2383a5e1870607a4035d449e9342aaca421d11b9e23cea00fb4929163e`
 
-## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v02_02) (v02_02)
+## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v02_03) (v02_03)
 
-- Scores: Vertical 9.55/10 · Wide 9.54/10 (9.70 Audio/SFX, 9.60 Creative & Pacing, 0 Blocker / 0 Major)
-- Specs: 22.000s · 60.000 fps CFR (1,320 frames) · full-bleed synthwave arcade trailer w/ 0.35x slow-mo dodge · -14.00 LUFS-I · -2.12 dBTP
-- Notes: Full-bleed 60 fps CT supercar getaway trailer: '$1,000 BAG.' & '3 LANES.' cold open with digital-silence laser-eye freeze into 'GET RICH. GET OUT. OR GET REKT.', 3-panel '10 DRIVERS.' comic cuts, native 16:9 & 9:16 live gameplay capture, 'EXIT PASSED · MULTIPLIER UP' (2x), 0.35x slow-mo Red District sell-wall drift with low-pass audio sweep, 'CRASH OUT / CASH OUT' split climax, café & Repo Depot smash-cuts, and pixel wordmark End Card.
-- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v02_02-vertical.jpg)
-  - SHA-256: `23d6714dc80f7ee424ec99b0e31f8f7a0d7c57e12ac918e3acf8590ee1b40d9a`
-- [wide MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_02/exit-liquidity_v02_02_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v02_02-wide.jpg)
-  - SHA-256: `7d1d9fbee51cb80c93ff3e9b1ab01ccf5aac61d6b29751e09636b0680159950e`
+- Scores: Wide 9.66/10 · Vertical 9.58/10 (9.80 Audio/SFX, 9.70 Pacing, 9.65 Wide Anatomy & Craft, 0 Blocker / 0 Major)
+- Specs: 22.000s · 60.000 fps CFR (1,320 frames) · full-bleed synthwave arcade trailer w/ redrawn forward-facing supercar sprites & 0.35x slow-mo dodge · -14.00 LUFS-I · -2.12 dBTP
+- Notes: Full-bleed 60 fps CT supercar getaway trailer featuring freshly redrawn forward-facing sprites for Ansem, Inversebrah (Frog), Frank, Bangerz, and Kimchi across live gameplay and staged cinema beats: '$1,000 BAG.' & '3 LANES.' cold open, digital-silence freeze into 'GET RICH. GET OUT. OR GET REKT.', 3-panel '10 DRIVERS.' comic cuts, native 16:9 & 9:16 gameplay, 'EXIT PASSED · MULTIPLIER UP' (2x), 0.35x slow-mo Red District sell-wall drift, 'CRASH OUT / CASH OUT' split climax, café & Repo Depot smash-cuts, and pixel wordmark End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_03/exit-liquidity_v02_03_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_03/exit-liquidity_v02_03_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v02_03-vertical.jpg)
+  - SHA-256: `4c6e5c14e67b4cfda40aae0be148cf94d67646da5954115d1ca3b3a4249d11a6`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_03/exit-liquidity_v02_03_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v02_03/exit-liquidity_v02_03_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v02_03-wide.jpg)
+  - SHA-256: `369da60d958b0cbb7474b8f12b5da15004beb2f227f198fccbd8b2bdcbd73f68`
 
 ## [Torta Pounder](https://infernotrades.github.io/commercials-hub/#torta-pounder-v02_01) (v02_01)
 
