@@ -3,8 +3,46 @@
   "subtitle": "Always-on 60 fps Cinema-Smooth commercial screening library. Every spot is rendered at native 60.000 fps CFR with continuous sub-pixel scrolling, 180° shutter blur, disjoint push-slides, -14.0 LUFS-I mastered audio, and passes an Independent Blind Video Director (>= 9.00/10 Wide & Vertical, 0 Blocker / 0 Major).",
   "publicUrl": "https://infernotrades.github.io/commercials-hub",
   "basePath": "/commercials-hub",
-  "updatedAt": "2026-12-28T19:29:00-08:00",
+  "updatedAt": "2026-12-28T19:33:00-08:00",
   "items": [
+    {
+      "id": "exit-liquidity-v01_00",
+      "shortLabel": "Exit Liquidity v01_00",
+      "displayTitle": "Exit Liquidity",
+      "durationSeconds": 20,
+      "title": "Exit Liquidity Commercial",
+      "version": "v01_00",
+      "badge": "60 FPS APPROVED · LATEST",
+      "scoresSummary": "Vertical 9.83/10 · Wide 9.78/10 (2.97/3.00 Motion Fluidity in both formats, 0 Blocker / 0 Major)",
+      "specs": "20.000s · 60.000 fps CFR (1,200 frames) · 5 disjoint clipped push-slides w/ 180° shutter blur · 0 frozen gameplay frames · -13.9 LUFS-I · -2.3 dBTP",
+      "notes": "60 fps retro-arcade hype cut: Unipcs driver select, BUY THE PUMP and SELL THE DUMP lane switches, CONVICTION double-gain 4x HOT streak, whale barrier slalom, BANK $4,975 exit ramp, 100%-opaque off-stage handset sweep, and centered neon End Card.",
+      "files": {
+        "vertical": {
+          "label": "Vertical (1080×1920 @ 60 fps · Reels / Shorts)",
+          "score": "9.83 / 10",
+          "meta": "1080×1920 @ 60 fps · H.264 High L4.2",
+          "path": "exit-liquidity/v01_00/exit-liquidity_v01_00_vertical.mp4",
+          "sha256": "b8d281f4ffcc65de04caf1f1e34f819292e00ac4d261da4626e9273dc18469d7",
+          "posterAt": 19
+        },
+        "wide": {
+          "label": "Wide (1920×1080 @ 60 fps · YouTube / Web)",
+          "score": "9.78 / 10",
+          "meta": "1920×1080 @ 60 fps · H.264 High L4.2",
+          "path": "exit-liquidity/v01_00/exit-liquidity_v01_00_wide.mp4",
+          "sha256": "9173974ab749eeab08526afd7b969018aecbcea636dc8622d03d7b3a4806dfff",
+          "posterAt": 3.5
+        },
+        "slowmoVertical": {
+          "path": "exit-liquidity/v01_00/exit-liquidity_v01_00_vertical_transitions_slowmo.mp4",
+          "sha256": "915f159e1af52d7ead0943ff9277148157f77a1024d3b717078e015ad8b21f2f"
+        },
+        "slowmoWide": {
+          "path": "exit-liquidity/v01_00/exit-liquidity_v01_00_wide_transitions_slowmo.mp4",
+          "sha256": "a2ccd79a608cb062306ee6e24cb7d7be50cd58c8a313b9c8fb8be57d82390028"
+        }
+      }
+    },
     {
       "id": "torta-pounder-v01_00",
       "shortLabel": "Torta Pounder v01_00",

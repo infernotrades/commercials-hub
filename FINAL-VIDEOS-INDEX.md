@@ -4,7 +4,17 @@
 
 [JSON catalog](https://infernotrades.github.io/commercials-hub/catalog.json)
 
-Updated 2026-12-28T19:29:00-08:00
+Updated 2026-12-28T19:33:00-08:00
+
+## [Exit Liquidity](https://infernotrades.github.io/commercials-hub/#exit-liquidity-v01_00) (v01_00)
+
+- Scores: Vertical 9.83/10 · Wide 9.78/10 (2.97/3.00 Motion Fluidity in both formats, 0 Blocker / 0 Major)
+- Specs: 20.000s · 60.000 fps CFR (1,200 frames) · 5 disjoint clipped push-slides w/ 180° shutter blur · 0 frozen gameplay frames · -13.9 LUFS-I · -2.3 dBTP
+- Notes: 60 fps retro-arcade hype cut: Unipcs driver select, BUY THE PUMP and SELL THE DUMP lane switches, CONVICTION double-gain 4x HOT streak, whale barrier slalom, BANK $4,975 exit ramp, 100%-opaque off-stage handset sweep, and centered neon End Card.
+- [vertical MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_vertical.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_vertical_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v01_00-vertical.jpg)
+  - SHA-256: `b8d281f4ffcc65de04caf1f1e34f819292e00ac4d261da4626e9273dc18469d7`
+- [wide MP4](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_wide.mp4) · [0.5x Slow-Mo](https://infernotrades.github.io/commercials-hub/media/exit-liquidity/v01_00/exit-liquidity_v01_00_wide_transitions_slowmo.mp4) · [Poster](https://infernotrades.github.io/commercials-hub/posters/exit-liquidity-v01_00-wide.jpg)
+  - SHA-256: `9173974ab749eeab08526afd7b969018aecbcea636dc8622d03d7b3a4806dfff`
 
 ## [Torta Pounder](https://infernotrades.github.io/commercials-hub/#torta-pounder-v01_00) (v01_00)
 
